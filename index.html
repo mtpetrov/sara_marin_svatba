@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="bg" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сара и Марин — Сватбена покана | Sara &amp; Marín</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Романтични и четливи шрифтове с пълна поддръжка на кирилица и латиница -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Marck+Script&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        script: ['"Great Vibes"', '"Marck Script"', 'cursive'],
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Manrope"', 'sans-serif'],
+                    },
+                    colors: {
+                        stone: {50:'#FCF9F4',100:'#F5EEE4',200:'#E9DDCF',300:'#D4C2B0',400:'#A99580',500:'#806D5B',600:'#635043',700:'#49372B',800:'#39291F',900:'#2A1D15'},
+                        ivory: {
+                            50: '#FFFCF6',
+                            100: '#FCF7EE',
+                            200: '#F7EDE0',
+                            300: '#EDDFCC',
+                        },
+                        champagne: {
+                            100: '#F9EFE1',
+                            200: '#F3E4CF',
+                            300: '#E9D4B8',
+                            400: '#DCC3A0',
+                        },
+                        antique: {
+                            300: '#DFCCA5',
+                            400: '#C6A46B',
+                            500: '#B48B4B',
+                            600: '#936A32',
+                            700: '#77501F',
+                        },
+                        sage: {
+                            50: '#F7F8F1',
+                            100: '#EFF1E6',
+                            200: '#DDE3D1',
+                            300: '#BCC7A9',
+                            400: '#98A784',
+                            500: '#75845F',
+                            600: '#5E6E4B',
+                            700: '#48583A',
+                            800: '#34432C',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Нежна, романтична палитра: слонова кост, меко шампанско и евкалиптово зелено с деликатни антични детайли */
+        body {
+            background-color: #FCF9F5;
+            background-image:
+                radial-gradient(circle at 12% 8%, rgba(212, 194, 158, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 88% 16%, rgba(143, 166, 146, 0.18) 0%, transparent 48%),
+                radial-gradient(circle at 18% 65%, rgba(143, 166, 146, 0.12) 0%, transparent 45%),
+                radial-gradient(circle at 82% 85%, rgba(221, 208, 189, 0.22) 0%, transparent 50%);
+            color: #3E3A35;
+            overflow-x: hidden;
+        }
+
+        .romantic-title-gradient {
+            background: linear-gradient(135deg, #58715C 0%, #7C8767 45%, #9E8251 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .invitation-sheet {
+            background: linear-gradient(180deg, rgba(254, 252, 250, 0.96) 0%, rgba(248, 243, 236, 0.94) 100%);
+            backdrop-filter: blur(14px);
+            box-shadow:
+                0 22px 55px -16px rgba(111, 138, 115, 0.14),
+                0 8px 26px -8px rgba(184, 155, 103, 0.12);
+        }
+
+        .card-delicate {
+            background: rgba(254, 252, 250, 0.92);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(184, 155, 103, 0.28);
+            box-shadow: 0 12px 32px -14px rgba(111, 138, 115, 0.14);
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.95s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes gentleSway {
+            0%, 100% { transform: rotate(0deg) translateY(0px); }
+            50% { transform: rotate(1.4deg) translateY(-3px); }
+        }
+
+        .floral-sway {
+            animation: gentleSway 8s ease-in-out infinite;
+        }
+
+        /* Интерактивни чипове за множествен избор (диети и напитки) */
+        .option-checkbox:checked + .option-pill {
+            background: linear-gradient(135deg, #F4F7F4 0%, #F8F3EC 100%);
+            border-color: #6F8A73;
+            color: #354538;
+            box-shadow: 0 4px 14px rgba(111, 138, 115, 0.15);
+        }
+        .option-checkbox:checked + .option-pill .check-badge {
+            background-color: #6F8A73;
+            border-color: #6F8A73;
+            color: white;
+        }
+
+        /* Интерактивни радио карти (присъствие и хотел) */
+        .option-radio:checked + .radio-card {
+            background: linear-gradient(135deg, #F4F7F4 0%, #F8F3EC 100%);
+            border-color: #6F8A73;
+            box-shadow: 0 4px 16px rgba(111, 138, 115, 0.15);
+        }
+        .option-radio:checked + .radio-card .radio-dot {
+            border-color: #6F8A73;
+            background-color: #6F8A73;
+            box-shadow: inset 0 0 0 3px #FEFCFA;
+        }
+
+        /* Плавно разкриване на условни текстови полета */
+        .conditional-drawer {
+            display: grid;
+            grid-template-rows: 0fr;
+            opacity: 0;
+            transition: grid-template-rows 0.35s ease, opacity 0.3s ease, margin-top 0.35s ease;
+            margin-top: 0;
+        }
+        .conditional-drawer.open {
+            grid-template-rows: 1fr;
+            opacity: 1;
+            margin-top: 0.75rem;
+        }
+        .conditional-drawer > div {
+            overflow: hidden;
+        }
+
+        /* Избран стил: класическа покана от шампанско, антично злато и кремави рози. */
+        body {
+            color: #49372B;
+            background-color: #F7EDDF;
+            background-image: radial-gradient(ellipse at 9% 9%, #EAD5B9 0%, transparent 42%),
+                radial-gradient(ellipse at 95% 45%, rgba(147,161,119,.14), transparent 38%),
+                radial-gradient(ellipse at 20% 85%, rgba(216,188,144,.18), transparent 42%);
+        }
+        .romantic-title-gradient {
+            color: #93612C;
+            background: linear-gradient(110deg, #80501D 5%, #A8783C 48%, #875724 95%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        nav a.font-script { color: #93612C; }
+        .invitation-sheet {
+            border-radius: 4px;
+            background-color: #F9EDDC;
+            background-image: radial-gradient(ellipse at 50% 30%, #FFF8EE 0%, #F8EBD9 66%, #F3E2CB 100%);
+            box-shadow: 0 24px 58px -22px rgba(106,73,37,.30), 0 3px 10px rgba(151,115,68,.10);
+            isolation: isolate;
+        }
+        .invitation-sheet::before {
+            content: ''; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+            opacity: .14;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.48'/%3E%3C/svg%3E");
+        }
+        .invitation-inner {
+            position: relative; border: 1px solid #AD7E37;
+            outline: 1px solid #D0AA67; outline-offset: -6px;
+            min-width: 0; padding: 88px 24px 108px;
+        }
+        .invitation-inner > :not(.invitation-floral):not(.frame-corner) { position: relative; z-index: 3; }
+        .invitation-floral {
+            position: absolute; display: block; pointer-events: none; user-select: none; z-index: 2;
+            object-fit: contain; max-width: none; filter: drop-shadow(0 3px 3px rgba(91,67,38,.10));
+        }
+        .floral-upper { top: -19px; left: -20px; width: min(38%, 322px); }
+        .floral-lower { bottom: -16px; right: -17px; width: min(30%, 238px); }
+        .frame-corner { position: absolute; width: 25px; height: 25px; border: 1px solid #AE803D; pointer-events: none; z-index: 1; background: transparent; }
+        .frame-tl { top: 5px; left: 5px; border-width: 0 1px 1px 0; border-radius: 0 0 20px 0; }
+        .frame-tr { top: 5px; right: 5px; border-width: 0 0 1px 1px; border-radius: 0 0 0 20px; }
+        .frame-bl { bottom: 5px; left: 5px; border-width: 1px 1px 0 0; border-radius: 0 20px 0 0; }
+        .frame-br { bottom: 5px; right: 5px; border-width: 1px 0 0 1px; border-radius: 20px 0 0 0; }
+        .invitation-inner [data-i18n="heroSubtitle"] {
+            font-family: "Cormorant Garamond", Georgia, serif; font-style: normal; font-size: clamp(1.05rem,2.1vw,1.48rem);
+            font-weight: 600; color: #49372B; text-transform: uppercase; letter-spacing: .15em; line-height: 1.4;
+            max-width: 36rem; margin: 0 auto 13px;
+        }
+        .invitation-inner h1 {
+            font-size: clamp(3.1rem, 8.6vw, 6.2rem); line-height: 1.27; font-weight: 400;
+            padding: 0 .025em .09em; margin: 8px auto 0; max-width: 100%; overflow-wrap: normal;
+        }
+        .heart-divider, .rings-divider { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 8px auto; }
+        .heart-divider span, .rings-divider span { width: clamp(35px, 12vw, 120px); height: 1px; background: linear-gradient(90deg, transparent, #B68A4C); }
+        .heart-divider span:last-child, .rings-divider span:last-child { transform: scaleX(-1); }
+        .rings-divider { gap: 10px; margin: 6px auto 12px; }
+        .invitation-inner [data-i18n="saveTheDate"], .invitation-inner [data-i18n="countdownHeading"] { color: #936A32; }
+        .invitation-inner [data-i18n="heroMessage"] { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.22rem; color: #49372B; line-height: 1.45; }
+        .invitation-inner .rounded-3xl { border-radius: 6px; background: rgba(255,251,244,.66); border-color: #D4B98A; box-shadow: none; }
+        #countdown-container .rounded-2xl { border-radius: 5px; background: rgba(255,251,244,.74); border-color: #D8BF98; }
+        .card-delicate { background: rgba(255,252,246,.94); border-color: rgba(180,139,75,.36); box-shadow: 0 12px 32px -14px rgba(124,92,52,.16); }
+        a.bg-sage-500, button.bg-sage-500 { background-color: #98703C; }
+        a.bg-sage-500:hover, button.bg-sage-500:hover { background-color: #795322; }
+        .option-checkbox:checked + .option-pill, .option-radio:checked + .radio-card {
+            background: linear-gradient(135deg,#F0F1E6,#FBF2E3); border-color: #87956D; box-shadow: 0 4px 14px rgba(115,132,95,.12);
+        }
+        .option-checkbox:checked + .option-pill .check-badge, .option-radio:checked + .radio-card .radio-dot { background-color: #75845F; border-color: #75845F; }
+        @media(min-width: 640px) {
+            .invitation-inner { padding: 76px 105px 84px; }
+            .invitation-inner [data-i18n="heroSubtitle"] { padding-left: 12px; padding-right: 12px; }
+        }
+        @media(min-width: 900px) {
+            .invitation-inner { padding: 76px 125px 84px; }
+        }
+        @media(max-width: 639px) {
+            .invitation-inner { padding: 91px 14px 90px; }
+            .floral-upper { width: 156px; top: -14px; left: -14px; }
+            .floral-lower { width: 125px; bottom: -12px; right: -12px; }
+            .invitation-inner [data-i18n="heroSubtitle"] { font-size: .99rem; letter-spacing: .105em; max-width: 14rem; }
+            .invitation-inner h1 { font-size: clamp(2.4rem, 10.8vw, 4.1rem); line-height: 1.27; }
+            .invitation-inner [data-i18n="heroMessage"] { font-size: 1.1rem; }
+            .rings-divider svg { width: 62px; height: 35px; }
+            #countdown-container .grid { gap: 5px; }
+            #countdown-container .grid > div { padding-left: 2px; padding-right: 2px; }
+            #countdown-container [data-i18n^="cd"] { font-size: 9px; letter-spacing: .025em; }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-sage-200 selection:text-sage-800">
+
+    <!-- ГОРНА НАВИГАЦИОННА ЛЕНТА С ДВУЕЗИЧЕН ПРЕВКЛЮЧВАТЕЛ (БГ | ES) -->
+    <nav class="fixed top-0 inset-x-0 z-50 bg-ivory-100/90 backdrop-blur-md border-b border-antique-400/25 transition-all">
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+            <!-- Романтичен монограм -->
+            <a href="#home" class="font-script text-3xl sm:text-4xl text-sage-700 hover:text-sage-600 transition-colors shrink-0">
+                <span data-i18n="monogramLeft">С</span> <span class="text-antique-500">&amp;</span> <span data-i18n="monogramRight">М</span>
+            </a>
+
+            <!-- Навигационни връзки (Desktop) -->
+            <div class="hidden md:flex items-center space-x-8 text-xs uppercase tracking-[0.22em] font-semibold text-stone-600">
+                <a href="#home" data-i18n="navHome" class="hover:text-sage-700 transition-colors">Начало</a>
+                <a href="#program" data-i18n="navProgram" class="hover:text-sage-700 transition-colors">Програма</a>
+                <a href="#rsvp" data-i18n="navRsvp" class="hover:text-sage-700 transition-colors">Потвърждение</a>
+            </div>
+
+            <!-- Превключвател БГ / ES + Бутон Потвърди -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <div role="group" aria-label="Избор на език / Selección de idioma"
+                     class="inline-flex items-center p-1 rounded-full bg-champagne-200/90 border border-antique-400/35 shadow-inner">
+                    <button type="button" id="lang-btn-bg" onclick="setLanguage('bg')"
+                            class="px-2.5 sm:px-3 py-1 rounded-full text-xs font-semibold tracking-wide transition-all flex items-center gap-1.5 bg-white text-sage-800 shadow-sm border border-sage-200">
+                        <span aria-hidden="true">🇧🇬</span>
+                        <span>БГ</span>
+                    </button>
+                    <button type="button" id="lang-btn-es" onclick="setLanguage('es')"
+                            class="px-2.5 sm:px-3 py-1 rounded-full text-xs font-semibold tracking-wide transition-all flex items-center gap-1.5 text-stone-600 hover:text-stone-900">
+                        <span aria-hidden="true">🇪🇸</span>
+                        <span>ES</span>
+                    </button>
+                </div>
+
+                <a href="#rsvp" data-i18n="navCta"
+                   class="hidden sm:inline-flex px-4 py-2 rounded-full bg-sage-500 hover:bg-sage-600 text-white text-xs uppercase tracking-wider font-semibold transition-all shadow-sm">
+                    Потвърди
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. НАЧАЛЕН ЕКРАН — НЕЖНА РОМАНТИЧНА СВАТБЕНА ПОКАНА -->
+    <header id="home" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-3 sm:px-6 overflow-hidden">
+        <!-- Деликатни акварелни сияния -->
+        <div class="absolute inset-0 pointer-events-none overflow-hidden">
+            <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-sage-200/30 blur-3xl"></div>
+            <div class="absolute top-1/4 -right-24 w-[28rem] h-[28rem] rounded-full bg-champagne-300/45 blur-3xl"></div>
+            <div class="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-sage-100/50 blur-3xl"></div>
+        </div>
+
+        <!-- ОСНОВЕН ЛИСТ НА ПОКАНАТА С НЕЖНА РАМКА И АКВАРЕЛНИ ФЛОРАЛНИ ОРНАМЕНТИ -->
+        <div class="relative z-10 w-full max-w-4xl mx-auto fade-in-up">
+            <div class="invitation-sheet relative p-3 sm:p-5 md:p-6 border border-antique-400/50">
+                <!-- Вътрешна фина рамка -->
+                <div class="invitation-inner relative text-center">
+
+                    <!-- Флорална композиция от избрания дизайн: кремави рози, зелени листа и златни клонки. -->
+                    <img class="invitation-floral floral-upper" src="data:image/webp;base64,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" alt="" aria-hidden="true" decoding="async">
+                    <img class="invitation-floral floral-lower" src="data:image/webp;base64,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" alt="" aria-hidden="true" decoding="async">
+                    <!-- Двойна златна рамка с класически декоративни ъгли. -->
+                    <span class="frame-corner frame-tl" aria-hidden="true"></span><span class="frame-corner frame-tr" aria-hidden="true"></span>
+                    <span class="frame-corner frame-bl" aria-hidden="true"></span><span class="frame-corner frame-br" aria-hidden="true"></span>
+
+                    <!-- ВЪТРЕШНО СЪДЪРЖАНИЕ НА ПОКАНАТА -->
+                    <!-- Основен надпис на поканата -->
+                    <p data-i18n="heroSubtitle" class="font-serif italic text-2xl sm:text-3xl text-sage-600 tracking-wide mb-2">
+                        С радост ви каним на нашата сватба
+                    </p>
+
+                    <div class="heart-divider" aria-hidden="true"><span></span><svg viewBox="0 0 24 24" width="19" height="19"><path d="M12 21C9.5 18.4 2.5 13.3 2.5 7.9 2.5 2.6 9.3 1.3 12 6c2.7-4.7 9.5-3.4 9.5 1.9 0 5.4-7 10.5-9.5 13.1Z" fill="#B48B4B" stroke="#936A32" stroke-width=".6"/></svg><span></span></div>
+
+                    <!-- Имената на младоженците с нежен калиграфски шрифт -->
+                    <h1 data-i18n="coupleNames" class="font-script text-6xl sm:text-8xl md:text-[6.2rem] romantic-title-gradient py-2 leading-tight">
+                        Сара и Марин
+                    </h1>
+
+                    <div class="rings-divider" aria-hidden="true"><span></span><svg viewBox="0 0 84 44" width="74" height="40" fill="none"><ellipse cx="33" cy="22" rx="17" ry="18" transform="rotate(-22 33 22)" stroke="#A87536" stroke-width="2.5"/><ellipse cx="33" cy="22" rx="13.5" ry="14.7" transform="rotate(-22 33 22)" stroke="#D4B174" stroke-width=".9"/><ellipse cx="51" cy="22" rx="17" ry="18" transform="rotate(22 51 22)" stroke="#A87536" stroke-width="2.5"/><ellipse cx="51" cy="22" rx="13.5" ry="14.7" transform="rotate(22 51 22)" stroke="#E3C58F" stroke-width=".9"/></svg><span></span></div>
+
+                    <!-- СВАТБЕНА ДАТА С ГОЛЕМИ ЕЛЕГАНТНИ ЦИФРИ -->
+                    <div class="mt-5 mb-8">
+                        <div class="inline-flex flex-col items-center px-7 sm:px-12 py-4 rounded-3xl bg-gradient-to-b from-ivory-50 to-champagne-200/75 border border-antique-400/40 shadow-sm">
+                            <span data-i18n="saveTheDate" class="text-[11px] uppercase tracking-[0.3em] text-sage-600 font-semibold mb-1">
+                                Запазете датата
+                            </span>
+                            <div data-i18n="weddingDateBig" class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold tracking-wider text-stone-700">
+                                24.04.2027 г.
+                            </div>
+                            <span data-i18n="weddingDayPlace" class="text-xs sm:text-sm text-antique-600 font-medium tracking-widest uppercase mt-1">
+                                Събота • гр. Плевен, България
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- ЖИВ БРОЯЧ НА ОСТАВАЩО ВРЕМЕ -->
+                    <div id="countdown-container" class="max-w-xl mx-auto mb-8">
+                        <p data-i18n="countdownHeading" class="text-xs uppercase tracking-[0.22em] text-sage-600 font-semibold mb-3">
+                            До тържествения момент остават
+                        </p>
+                        <div class="grid grid-cols-4 gap-2 sm:gap-4">
+                            <div class="rounded-2xl py-3.5 px-2 sm:p-4 bg-white/85 border border-sage-200 shadow-sm">
+                                <span id="cd-days" class="block font-serif text-3xl sm:text-4xl font-semibold text-stone-700">0</span>
+                                <span data-i18n="cdDays" class="block text-[10px] sm:text-xs uppercase tracking-wider text-sage-600 font-semibold mt-1">Дни</span>
+                            </div>
+                            <div class="rounded-2xl py-3.5 px-2 sm:p-4 bg-white/85 border border-sage-200 shadow-sm">
+                                <span id="cd-hours" class="block font-serif text-3xl sm:text-4xl font-semibold text-stone-700">00</span>
+                                <span data-i18n="cdHours" class="block text-[10px] sm:text-xs uppercase tracking-wider text-sage-600 font-semibold mt-1">Часове</span>
+                            </div>
+                            <div class="rounded-2xl py-3.5 px-2 sm:p-4 bg-white/85 border border-sage-200 shadow-sm">
+                                <span id="cd-minutes" class="block font-serif text-3xl sm:text-4xl font-semibold text-stone-700">00</span>
+                                <span data-i18n="cdMinutes" class="block text-[10px] sm:text-xs uppercase tracking-wider text-sage-600 font-semibold mt-1">Минути</span>
+                            </div>
+                            <div class="rounded-2xl py-3.5 px-2 sm:p-4 bg-white/85 border border-sage-200 shadow-sm">
+                                <span id="cd-seconds" class="block font-serif text-3xl sm:text-4xl font-semibold text-antique-600">00</span>
+                                <span data-i18n="cdSeconds" class="block text-[10px] sm:text-xs uppercase tracking-wider text-sage-600 font-semibold mt-1">Секунди</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Поетичен текст на поканата -->
+                    <p data-i18n="heroMessage" class="max-w-xl mx-auto text-stone-600 text-sm sm:text-base leading-relaxed font-normal mb-8 px-2">
+                        Ще бъде истинско щастие за нас да споделите този специален ден, изпълнен с любов, усмивки и незабравими спомени.
+                    </p>
+
+                    <!-- Бързи бутони -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+                        <a href="#program" data-i18n="btnSeeProgram"
+                           class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-antique-400/70 bg-ivory-50 text-stone-700 hover:bg-champagne-200/70 text-xs uppercase tracking-widest font-semibold transition-all">
+                            Виж програмата
+                        </a>
+                        <a href="#rsvp" data-i18n="btnConfirmHero"
+                           class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-sage-500 hover:bg-sage-600 text-white text-xs uppercase tracking-widest font-semibold shadow-sm hover:shadow transition-all">
+                            Потвърди присъствие
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- НЕЖЕН ФЛОРАЛЕН РАЗДЕЛИТЕЛ -->
+    <div class="flex items-center justify-center py-2 px-4 overflow-hidden">
+        <svg class="w-72 sm:w-96 h-12" viewBox="0 0 360 48" fill="none">
+            <path d="M12 24 H136" stroke="#C4AF84" stroke-width="0.8" stroke-opacity="0.55"/>
+            <path d="M224 24 H348" stroke="#C4AF84" stroke-width="0.8" stroke-opacity="0.55"/>
+            <path d="M128 24 C118 16, 106 16, 98 24 C106 30, 118 30, 128 24 Z" fill="#8FA692" fill-opacity="0.48" stroke="#58715C" stroke-width="0.7"/>
+            <path d="M232 24 C242 16, 254 16, 262 24 C254 30, 242 30, 232 24 Z" fill="#8FA692" fill-opacity="0.48" stroke="#58715C" stroke-width="0.7"/>
+            <g transform="translate(180, 24)">
+                <circle cx="0" cy="0" r="13" fill="#FEFCFA" stroke="#C4AF84" stroke-width="0.9"/>
+                <path d="M-8 -2 C-9 -8, 4 -11, 8 -4 C11 3, 3 9, -6 6 C-9 4, -7 -5, 0 -5" stroke="#9E8251" stroke-width="0.9" fill="#F8F3EC"/>
+                <circle cx="0" cy="0" r="2.4" fill="#6F8A73"/>
+            </g>
+            <circle cx="152" cy="24" r="2.2" fill="#D4C29E"/>
+            <circle cx="208" cy="24" r="2.2" fill="#D4C29E"/>
+        </svg>
+    </div>
+
+    <!-- 2. ПРОГРАМА НА СЪБИТИЕТО -->
+    <section id="program" class="py-16 sm:py-20 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-14">
+                <span data-i18n="programEyebrow" class="text-xs uppercase tracking-[0.26em] text-sage-600 font-semibold">
+                    24 Април 2027 г. • Сватбен ден
+                </span>
+                <h2 data-i18n="programTitle" class="font-serif text-4xl sm:text-5xl font-semibold text-stone-700 mt-2">
+                    Програма и локации
+                </h2>
+                <p data-i18n="programSubtitle" class="text-stone-600 text-sm sm:text-base mt-3 max-w-lg mx-auto font-normal">
+                    Подробности за часовете и местата, на които ще отпразнуваме любовта си в гр. Плевен.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Събитие 1: Граждански брак -->
+                <div class="card-delicate relative rounded-3xl p-7 sm:p-8 text-center transition-all hover:-translate-y-1 flex flex-col justify-between overflow-hidden">
+                    <svg class="w-16 h-16 absolute -top-2 -right-2 pointer-events-none opacity-65" viewBox="0 0 80 80" fill="none">
+                        <path d="M55 25 C45 18, 32 18, 26 28 C36 33, 47 32, 55 25 Z" fill="#8FA692" fill-opacity="0.45"/>
+                        <circle cx="56" cy="24" r="8" fill="#F8F3EC" stroke="#C4AF84" stroke-width="0.8"/>
+                        <circle cx="56" cy="24" r="2.2" fill="#D4C29E"/>
+                    </svg>
+
+                    <div>
+                        <div class="w-14 h-14 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-sage-50 to-champagne-200 border border-antique-400/35 text-sage-600 flex items-center justify-center">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <circle cx="9" cy="14" r="5"></circle>
+                                <circle cx="15" cy="14" r="5"></circle>
+                                <path d="M12 6l1.5-2h-3L12 6z"></path>
+                            </svg>
+                        </div>
+                        <div data-i18n="event1Time" class="inline-block px-4 py-1 rounded-full bg-sage-100/90 border border-sage-300/60 text-sage-700 font-semibold text-sm tracking-wide mb-3">
+                            14:30 ч.
+                        </div>
+                        <h3 data-i18n="event1Title" class="font-serif text-2xl font-semibold text-stone-700 mb-2">
+                            Граждански брак
+                        </h3>
+                        <p data-i18n="event1Venue" class="font-semibold text-antique-600 text-base mb-1">
+                            Зала „Катя Попова“
+                        </p>
+                        <p data-i18n="event1Address" class="text-stone-500 text-xs sm:text-sm leading-relaxed mb-6">
+                            пл. „Възраждане“ 1, 5800 гр. Плевен
+                        </p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=%D0%97%D0%B0%D0%BB%D0%B0+%D0%9A%D0%B0%D1%82%D1%8F+%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B0+%D0%9F%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD" 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl border border-sage-300 bg-sage-50/70 text-sage-800 hover:bg-sage-500 hover:text-white hover:border-sage-500 text-xs font-semibold uppercase tracking-wider transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span data-i18n="openMap">Отвори в карта</span>
+                    </a>
+                </div>
+
+                <!-- Събитие 2: Църковен брак -->
+                <div class="card-delicate relative rounded-3xl p-7 sm:p-8 text-center transition-all hover:-translate-y-1 flex flex-col justify-between overflow-hidden">
+                    <svg class="w-16 h-16 absolute -top-2 -right-2 pointer-events-none opacity-65" viewBox="0 0 80 80" fill="none">
+                        <path d="M55 25 C45 18, 32 18, 26 28 C36 33, 47 32, 55 25 Z" fill="#8FA692" fill-opacity="0.45"/>
+                        <circle cx="56" cy="24" r="8" fill="#F8F3EC" stroke="#C4AF84" stroke-width="0.8"/>
+                        <circle cx="56" cy="24" r="2.2" fill="#D4C29E"/>
+                    </svg>
+
+                    <div>
+                        <div class="w-14 h-14 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-sage-50 to-champagne-200 border border-antique-400/35 text-sage-600 flex items-center justify-center">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v4m-2-2h4M8 10l4-4 4 4v11H8V10z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 14l4-2v9H4v-7zm16 0l-4-2v9h4v-7z"></path>
+                            </svg>
+                        </div>
+                        <div data-i18n="event2Time" class="inline-block px-4 py-1 rounded-full bg-sage-100/90 border border-sage-300/60 text-sage-700 font-semibold text-sm tracking-wide mb-3">
+                            15:30 ч.
+                        </div>
+                        <h3 data-i18n="event2Title" class="font-serif text-2xl font-semibold text-stone-700 mb-2">
+                            Църковен брак
+                        </h3>
+                        <p data-i18n="event2Venue" class="font-semibold text-antique-600 text-base mb-1">
+                            Църква „Света Троица“
+                        </p>
+                        <p data-i18n="event2Address" class="text-stone-500 text-xs sm:text-sm leading-relaxed mb-6">
+                            ул. „Сан Стефано“ 7 (ул. „Света Троица“ 7), 5800 гр. Плевен
+                        </p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=%D0%A5%D1%80%D0%B0%D0%BC+%D0%A1%D0%B2%D0%B5%D1%82%D0%B0+%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0+%D0%9F%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD" 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl border border-sage-300 bg-sage-50/70 text-sage-800 hover:bg-sage-500 hover:text-white hover:border-sage-500 text-xs font-semibold uppercase tracking-wider transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span data-i18n="openMap">Отвори в карта</span>
+                    </a>
+                </div>
+
+                <!-- Събитие 3: Празненство -->
+                <div class="card-delicate relative rounded-3xl p-7 sm:p-8 text-center transition-all hover:-translate-y-1 flex flex-col justify-between overflow-hidden">
+                    <svg class="w-16 h-16 absolute -top-2 -right-2 pointer-events-none opacity-65" viewBox="0 0 80 80" fill="none">
+                        <path d="M55 25 C45 18, 32 18, 26 28 C36 33, 47 32, 55 25 Z" fill="#8FA692" fill-opacity="0.45"/>
+                        <circle cx="56" cy="24" r="8" fill="#F8F3EC" stroke="#C4AF84" stroke-width="0.8"/>
+                        <circle cx="56" cy="24" r="2.2" fill="#D4C29E"/>
+                    </svg>
+
+                    <div>
+                        <div class="w-14 h-14 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-sage-50 to-champagne-200 border border-antique-400/35 text-sage-600 flex items-center justify-center">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 3h8l-1 7a3 3 0 01-6 0L8 3z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 13v7m-4 0h8"></path>
+                            </svg>
+                        </div>
+                        <div data-i18n="event3Time" class="inline-block px-4 py-1 rounded-full bg-sage-100/90 border border-sage-300/60 text-sage-700 font-semibold text-sm tracking-wide mb-3">
+                            19:00 ч.
+                        </div>
+                        <h3 data-i18n="event3Title" class="font-serif text-2xl font-semibold text-stone-700 mb-2">
+                            Празненство
+                        </h3>
+                        <p data-i18n="event3Venue" class="font-semibold text-antique-600 text-base mb-1">
+                            Зала „Ферия“
+                        </p>
+                        <p data-i18n="event3Address" class="text-stone-500 text-xs sm:text-sm leading-relaxed mb-6">
+                            ж.к. Воден, ул. „Иван Мендиликов“ 2, 5800 гр. Плевен
+                        </p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=%D0%97%D0%B0%D0%BB%D0%B0+%D0%A4%D0%B5%D1%80%D0%B8%D1%8F+%D0%9F%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD" 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl border border-sage-300 bg-sage-50/70 text-sage-800 hover:bg-sage-500 hover:text-white hover:border-sage-500 text-xs font-semibold uppercase tracking-wider transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span data-i18n="openMap">Отвори в карта</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- НЕЖЕН ФЛОРАЛЕН РАЗДЕЛИТЕЛ -->
+    <div class="flex items-center justify-center py-2 px-4 overflow-hidden">
+        <svg class="w-72 sm:w-96 h-12" viewBox="0 0 360 48" fill="none">
+            <path d="M12 24 H136" stroke="#C4AF84" stroke-width="0.8" stroke-opacity="0.55"/>
+            <path d="M224 24 H348" stroke="#C4AF84" stroke-width="0.8" stroke-opacity="0.55"/>
+            <path d="M128 24 C118 16, 106 16, 98 24 C106 30, 118 30, 128 24 Z" fill="#8FA692" fill-opacity="0.48" stroke="#58715C" stroke-width="0.7"/>
+            <path d="M232 24 C242 16, 254 16, 262 24 C254 30, 242 30, 232 24 Z" fill="#8FA692" fill-opacity="0.48" stroke="#58715C" stroke-width="0.7"/>
+            <g transform="translate(180, 24)">
+                <circle cx="0" cy="0" r="13" fill="#FEFCFA" stroke="#C4AF84" stroke-width="0.9"/>
+                <path d="M-8 -2 C-9 -8, 4 -11, 8 -4 C11 3, 3 9, -6 6 C-9 4, -7 -5, 0 -5" stroke="#9E8251" stroke-width="0.9" fill="#F8F3EC"/>
+                <circle cx="0" cy="0" r="2.4" fill="#6F8A73"/>
+            </g>
+            <circle cx="152" cy="24" r="2.2" fill="#D4C29E"/>
+            <circle cx="208" cy="24" r="2.2" fill="#D4C29E"/>
+        </svg>
+    </div>
+
+    <!-- 3. ФОРМА ЗА ПОТВЪРЖДЕНИЕ НА ПРИСЪСТВИЕ (RSVP) -->
+    <section id="rsvp" class="py-16 sm:py-20 px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-10">
+                <span data-i18n="rsvpEyebrow" class="text-xs uppercase tracking-[0.26em] text-sage-600 font-semibold">
+                    Очакваме ви с нетърпение
+                </span>
+                <h2 data-i18n="rsvpTitle" class="font-serif text-4xl sm:text-5xl font-semibold text-stone-700 mt-2">
+                    Потвърждение на присъствие
+                </h2>
+                <!-- СРОК ЗА ПОТВЪРЖДЕНИЕ ДО 20 ДЕКЕМВРИ 2026 Г. -->
+                <div class="mt-4 inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-gradient-to-r from-sage-50 via-champagne-100 to-sage-50 border border-antique-400/45 text-stone-700 text-xs sm:text-sm font-medium shadow-sm">
+                    <svg class="w-4 h-4 text-sage-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    <span data-i18n="rsvpDeadline">
+                        Моля, потвърдете вашето присъствие до <strong>20 декември 2026 г.</strong>
+                    </span>
+                </div>
+            </div>
+
+            <div class="invitation-sheet relative rounded-[2.25rem] p-6 sm:p-10 border border-antique-400/40 overflow-hidden">
+                <!-- Нежни флорални ъгли на формата -->
+                <svg class="w-24 h-24 absolute -top-2 -left-2 pointer-events-none opacity-65" viewBox="0 0 110 110" fill="none">
+                    <path d="M30 48 C19 42, 13 31, 19 22 C28 27, 32 37, 30 48 Z" fill="#8FA692" fill-opacity="0.45"/>
+                    <path d="M48 30 C42 19, 31 13, 22 19 C27 28, 37 32, 48 30 Z" fill="#B4C8B7" fill-opacity="0.55"/>
+                    <circle cx="32" cy="32" r="10" fill="#F8F3EC" stroke="#C4AF84" stroke-width="0.8"/>
+                    <circle cx="32" cy="32" r="2.5" fill="#D4C29E"/>
+                </svg>
+                <svg class="w-24 h-24 absolute -top-2 -right-2 pointer-events-none opacity-65" viewBox="0 0 110 110" fill="none">
+                    <g transform="scale(-1, 1) translate(-110, 0)">
+                        <path d="M30 48 C19 42, 13 31, 19 22 C28 27, 32 37, 30 48 Z" fill="#8FA692" fill-opacity="0.45"/>
+                        <path d="M48 30 C42 19, 31 13, 22 19 C27 28, 37 32, 48 30 Z" fill="#B4C8B7" fill-opacity="0.55"/>
+                        <circle cx="32" cy="32" r="10" fill="#F8F3EC" stroke="#C4AF84" stroke-width="0.8"/>
+                        <circle cx="32" cy="32" r="2.5" fill="#D4C29E"/>
+                    </g>
+                </svg>
+
+                <!-- Валидационни съобщения (без alert) -->
+                <div id="form-error-box" class="hidden mb-6 p-4 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-sm flex items-start gap-3">
+                    <svg class="w-5 h-5 text-red-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span id="form-error-text"></span>
+                </div>
+
+                <form id="rsvp-form" novalidate class="relative z-10 space-y-7">
+                    <!-- 1. Имена на гостите -->
+                    <div>
+                        <label for="guestName" class="block text-sm font-semibold text-stone-700 mb-2">
+                            <span data-i18n="labelName">Вашите име и фамилия</span> <span class="text-sage-600">*</span>
+                        </label>
+                        <input type="text" id="guestName" name="guestName" required
+                               data-i18n-placeholder="placeholderName"
+                               placeholder="Например: Иван Иванов"
+                               class="w-full px-4 py-3.5 rounded-2xl bg-white/95 border border-antique-400/40 text-stone-800 placeholder-stone-400 focus:outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200/60 transition-all">
+                    </div>
+
+                    <div>
+                        <label for="companionNames" data-i18n="labelCompanions" class="block text-sm font-semibold text-stone-700 mb-2">Имена и фамилии на гостите, които ще ви придружат (по желание)</label>
+                        <textarea id="companionNames" name="companionNames" rows="2" maxlength="1000"
+                                  data-i18n-placeholder="placeholderCompanions" placeholder="Например: Мария Иванова, Петър Иванов"
+                                  class="w-full px-4 py-3.5 rounded-2xl bg-white/95 border border-antique-400/40 text-stone-800 placeholder-stone-400 focus:outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200/60 transition-all resize-y"></textarea>
+                        <p data-i18n="companionsHint" class="mt-2 text-xs text-stone-600">Ако ще присъствате сами, оставете полето празно. Посочете само гостите, за които потвърждавате присъствие.</p>
+                    </div>
+
+                    <!-- 2. Присъствие -->
+                    <div>
+                        <span class="block text-sm font-semibold text-stone-700 mb-3">
+                            <span data-i18n="labelAttendance">Ще присъствате ли на сватбата?</span> <span class="text-sage-600">*</span>
+                        </span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <label class="cursor-pointer block">
+                                <input type="radio" name="attendance" value="yes" class="option-radio sr-only" checked>
+                                <div class="radio-card p-4 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center gap-3">
+                                    <span class="radio-dot w-4 h-4 rounded-full border-2 border-stone-300 shrink-0 transition-all"></span>
+                                    <span data-i18n="attendYes" class="text-sm font-medium text-stone-700">С удоволствие ще присъствам</span>
+                                </div>
+                            </label>
+
+                            <label class="cursor-pointer block">
+                                <input type="radio" name="attendance" value="no" class="option-radio sr-only">
+                                <div class="radio-card p-4 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center gap-3">
+                                    <span class="radio-dot w-4 h-4 rounded-full border-2 border-stone-300 shrink-0 transition-all"></span>
+                                    <span data-i18n="attendNo" class="text-sm font-medium text-stone-700">За съжаление няма да мога</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 3. Диетични ограничения или алергии (Меню с опции + условно поле за алергия) -->
+                    <div>
+                        <div class="flex flex-wrap items-baseline justify-between gap-1 mb-2.5">
+                            <span data-i18n="labelDietary" class="block text-sm font-semibold text-stone-700">
+                                Диетични ограничения или алергии
+                            </span>
+                            <span data-i18n="dietaryHint" class="text-xs text-sage-600 italic font-medium">
+                                Изберете подходящите опции
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Нямам ограничения -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" id="diet-none" name="dietaryOptions" value="none" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="dietNone" class="text-sm font-medium text-stone-700">Нямам ограничения</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Вегетарианец -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="dietaryOptions" value="vegetarian" class="option-checkbox diet-specific sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="dietVegetarian" class="text-sm font-medium text-stone-700">Вегетарианец</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Веган -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="dietaryOptions" value="vegan" class="option-checkbox diet-specific sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="dietVegan" class="text-sm font-medium text-stone-700">Веган</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Алергия -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" id="diet-allergy" name="dietaryOptions" value="allergy" class="option-checkbox diet-specific sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="dietAllergy" class="text-sm font-medium text-stone-700">Алергия</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Условно поле при избор на „Алергия“ -->
+                        <div id="allergy-drawer" class="conditional-drawer">
+                            <div>
+                                <label for="allergyDetails" data-i18n="labelAllergyDetails" class="block text-xs font-semibold text-sage-700 mb-1.5">
+                                    Към какво имате алергия?
+                                </label>
+                                <input type="text" id="allergyDetails" name="allergyDetails"
+                                       data-i18n-placeholder="placeholderAllergyDetails"
+                                       placeholder="Например: ядки, глутен, лактоза, морски дарове..."
+                                       class="w-full px-4 py-3 rounded-2xl bg-white border border-sage-400/60 text-stone-800 placeholder-stone-400 text-sm focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200/60 transition-all">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Предпочитан алкохол (Мултичойс + опция „Друго“ вместо „Без алкохол“) -->
+                    <div>
+                        <div class="flex flex-wrap items-baseline justify-between gap-1 mb-2.5">
+                            <span data-i18n="labelAlcohol" class="block text-sm font-semibold text-stone-700">
+                                Предпочитан алкохол
+                            </span>
+                            <span data-i18n="alcoholHint" class="text-xs text-sage-600 italic font-medium">
+                                Може да изберете няколко
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <!-- Уиски -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="drinks" value="whisky" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="drinkWhisky" class="text-sm font-medium text-stone-700">Уиски</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Водка -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="drinks" value="vodka" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="drinkVodka" class="text-sm font-medium text-stone-700">Водка</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Ракия -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="drinks" value="rakia" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="drinkRakia" class="text-sm font-medium text-stone-700">Ракия</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Бяло вино -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="drinks" value="whiteWine" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="drinkWhiteWine" class="text-sm font-medium text-stone-700">Бяло вино</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Червено вино -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" name="drinks" value="redWine" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="drinkRedWine" class="text-sm font-medium text-stone-700">Червено вино</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+
+                            <!-- Друго -->
+                            <label class="cursor-pointer select-none">
+                                <input type="checkbox" id="drink-other" name="drinks" value="other" class="option-checkbox sr-only">
+                                <div class="option-pill p-3.5 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center justify-between gap-2">
+                                    <span data-i18n="drinkOther" class="text-sm font-medium text-stone-700">Друго</span>
+                                    <span class="check-badge w-5 h-5 rounded-md border border-stone-300 shrink-0 flex items-center justify-center text-transparent transition-colors">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Условно поле при избор на „Друго“ за алкохол -->
+                        <div id="other-drink-drawer" class="conditional-drawer">
+                            <div>
+                                <label for="otherDrinkDetails" data-i18n="labelOtherDrink" class="block text-xs font-semibold text-sage-700 mb-1.5">
+                                    Напишете вашия желан алкохол:
+                                </label>
+                                <input type="text" id="otherDrinkDetails" name="otherDrinkDetails"
+                                       data-i18n-placeholder="placeholderOtherDrink"
+                                       placeholder="Например: джин, ром, бира, розе, коняк..."
+                                       class="w-full px-4 py-3 rounded-2xl bg-white border border-sage-400/60 text-stone-800 placeholder-stone-400 text-sm focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200/60 transition-all">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Нужда от настаняване в хотел в гр. Плевен (Да / Не) -->
+                    <div>
+                        <span class="block text-sm font-semibold text-stone-700 mb-3">
+                            <span data-i18n="labelHotel">Имате ли нужда от настаняване в хотел в гр. Плевен?</span> <span class="text-sage-600">*</span>
+                        </span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <label class="cursor-pointer block">
+                                <input type="radio" name="hotelAccommodation" value="yes" class="option-radio sr-only">
+                                <div class="radio-card p-4 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center gap-3">
+                                    <span class="radio-dot w-4 h-4 rounded-full border-2 border-stone-300 shrink-0 transition-all"></span>
+                                    <span data-i18n="hotelYes" class="text-sm font-medium text-stone-700">Да, имам нужда от хотел</span>
+                                </div>
+                            </label>
+
+                            <label class="cursor-pointer block">
+                                <input type="radio" name="hotelAccommodation" value="no" class="option-radio sr-only" checked>
+                                <div class="radio-card p-4 rounded-2xl border border-antique-400/40 bg-white/95 hover:border-sage-400 transition-all flex items-center gap-3">
+                                    <span class="radio-dot w-4 h-4 rounded-full border-2 border-stone-300 shrink-0 transition-all"></span>
+                                    <span data-i18n="hotelNo" class="text-sm font-medium text-stone-700">Не, нямам нужда</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 6. Пожелание или песен за дансинга -->
+                    <div>
+                        <label for="messageOrSong" data-i18n="labelWish" class="block text-sm font-semibold text-stone-700 mb-2">
+                            Пожелание към младоженците или песен за дансинга
+                        </label>
+                        <textarea id="messageOrSong" name="messageOrSong" rows="3"
+                                  data-i18n-placeholder="placeholderWish"
+                                  placeholder="Напишете ни пожелание или любима песен, на която ще танцуваме заедно..."
+                                  class="w-full px-4 py-3.5 rounded-2xl bg-white/95 border border-antique-400/40 text-stone-800 placeholder-stone-400 focus:outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200/60 transition-all resize-none"></textarea>
+                    </div>
+
+                    <!-- Съгласие за обработване и изпращане на RSVP данните -->
+                    <div class="rounded-2xl border border-antique-400/40 bg-ivory-50 p-4 text-xs text-stone-600 space-y-3">
+                        <p data-i18n="privacyNotice">Данните се използват за организацията на сватбата. Отговорът се изпраща до младоженците чрез FormSubmit, който съхранява подадените отговори до 30 дни. Информацията за алергии е доброволна. Посочвайте данни за други гости само с тяхно съгласие.</p>
+                        <label class="flex items-start gap-3 cursor-pointer">
+                            <input id="rsvpConsent" type="checkbox" required class="mt-0.5 h-4 w-4 shrink-0 accent-[#A87537]">
+                            <span data-i18n="privacyConsent">Съгласявам се с изпращането и обработването на предоставените данни за организацията на сватбата, включително информация за алергии, ако съм я посочил/а.</span>
+                        </label>
+                    </div>
+                    <!-- Бутон за изпращане -->
+                    <div class="pt-2">
+                        <button type="submit" id="rsvp-submit-btn"
+                                class="w-full py-4 px-6 rounded-2xl bg-sage-500 hover:bg-sage-600 active:scale-[0.99] text-white font-semibold text-sm uppercase tracking-widest shadow-sm hover:shadow transition-all flex items-center justify-center gap-2.5">
+                            <span data-i18n="btnSubmit">Изпрати отговор</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- ЕКРАН ЗА БЛАГОДАРНОСТ И ПОТВЪРЖДЕНИЕ СЛЕД ИЗПРАЩАНЕ -->
+                <div id="thank-you-panel" class="hidden relative z-10 text-center py-6 space-y-6">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-sage-100 to-champagne-200 border border-sage-300 text-sage-600 flex items-center justify-center">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h3 data-i18n="thanksTitle" class="font-serif text-3xl font-semibold text-stone-700">Благодарим ви!</h3>
+                        <p class="text-stone-600 text-sm sm:text-base mt-2 max-w-md mx-auto">
+                            <span data-i18n="thanksSubtitle">Вашият отговор е приет за изпращане към</span>
+                            <span id="display-target-email" class="font-semibold text-sage-700"></span>.
+                        </p>
+                    </div>
+
+                    <!-- Обобщение на попълнените данни -->
+                    <div id="rsvp-summary-box" class="text-left bg-ivory-100 border border-antique-400/40 rounded-2xl p-5 text-xs sm:text-sm text-stone-700 space-y-2 whitespace-pre-line"></div>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                        <button type="button" id="copy-response-btn" data-i18n="btnCopyText"
+                                class="w-full sm:w-auto px-6 py-3 rounded-xl border border-antique-400 bg-ivory-50 text-stone-700 hover:bg-champagne-200/70 text-xs uppercase tracking-wider font-semibold transition-colors">
+                            Копирай текста
+                        </button>
+                    </div>
+
+                    <p id="copy-feedback" data-i18n="copyFeedback" class="hidden text-xs text-sage-600 font-semibold">
+                        Текстът на отговора беше копиран в клипборда!
+                    </p>
+
+                    <div class="pt-2">
+                        <button type="button" id="reset-form-btn" data-i18n="btnNewResponse" class="text-xs text-stone-500 hover:text-stone-800 underline">
+                            Попълни нов отговор
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЪР -->
+    <footer class="py-12 px-4 text-center border-t border-antique-400/25 bg-gradient-to-b from-ivory-100 to-champagne-200/70">
+        <p data-i18n="footerSubtitle" class="font-serif italic text-xl text-sage-600 mb-1">
+            С радост ви каним на нашата сватба
+        </p>
+        <p data-i18n="coupleNames" class="font-script text-4xl sm:text-5xl romantic-title-gradient py-1">
+            Сара и Марин
+        </p>
+        <p data-i18n="weddingDateBig" class="font-serif text-lg font-semibold text-stone-700 mt-1 tracking-widest">
+            24.04.2027 г.
+        </p>
+        <p data-i18n="footerCity" class="text-xs text-sage-600 mt-2 tracking-[0.25em] uppercase font-semibold">
+            гр. Плевен, България
+        </p>
+    </footer>
+
+    <!-- СКРИПТ ЗА ДВУЕЗИЧНОСТ (БГ / ES), УСЛОВНИ ПОЛЕТА, ЖИВ БРОЯЧ И ДИРЕКТНО ИЗПРАЩАНЕ ЧРЕЗ FORMSUBMIT -->
+    <script>
+        /**
+         * КОНФИГУРАЦИЯ НА ПОЛУЧАТЕЛЯ ЗА RSVP ОТГОВОРИТЕ
+         * (Заменете с вашия точен имейл адрес при нужда)
+         */
+        const WEDDING_EMAIL = "sara.marin.wedding@gmail.com";
+
+        let currentLang = "bg";
+
+        /**
+         * ПЪЛЕН РЕЧНИК ЗА ПРЕВОД МЕЖДУ БЪЛГАРСКИ (bg) И ИСПАНСКИ (es)
+         */
+        const TRANSLATIONS = {
+            bg: {
+                pageTitle: "Сара и Марин — Сватбена покана",
+                monogramLeft: "С",
+                monogramRight: "М",
+                navHome: "Начало",
+                navProgram: "Програма",
+                navRsvp: "Потвърждение",
+                navCta: "Потвърди",
+                heroSubtitle: "С радост ви каним на нашата сватба",
+                coupleNames: "Сара и Марин",
+                saveTheDate: "Запазете датата",
+                weddingDateBig: "24.04.2027 г.",
+                weddingDayPlace: "Събота • гр. Плевен, България",
+                countdownHeading: "До тържествения момент остават",
+                cdDays: "Дни",
+                cdHours: "Часове",
+                cdMinutes: "Минути",
+                cdSeconds: "Секунди",
+                heroMessage: "Ще бъде истинско щастие за нас да споделите този специален ден, изпълнен с любов, усмивки и незабравими спомени.",
+                btnSeeProgram: "Виж програмата",
+                btnConfirmHero: "Потвърди присъствие",
+                programEyebrow: "24 Април 2027 г. • Сватбен ден",
+                programTitle: "Програма и локации",
+                programSubtitle: "Подробности за часовете и местата, на които ще отпразнуваме любовта си в гр. Плевен.",
+                event1Time: "14:30 ч.",
+                event1Title: "Граждански брак",
+                event1Venue: "Зала „Катя Попова“",
+                event1Address: "пл. „Възраждане“ 1, 5800 гр. Плевен",
+                event2Time: "15:30 ч.",
+                event2Title: "Църковен брак",
+                event2Venue: "Църква „Света Троица“",
+                event2Address: "ул. „Сан Стефано“ 7 (ул. „Света Троица“ 7), 5800 гр. Плевен",
+                event3Time: "19:00 ч.",
+                event3Title: "Празненство",
+                event3Venue: "Зала „Ферия“",
+                event3Address: "ж.к. Воден, ул. „Иван Мендиликов“ 2, 5800 гр. Плевен",
+                openMap: "Отвори в карта",
+                rsvpEyebrow: "Очакваме ви с нетърпение",
+                rsvpTitle: "Потвърждение на присъствие",
+                rsvpDeadline: "Моля, потвърдете вашето присъствие до <strong>20 декември 2026 г.</strong>",
+                labelName: "Вашите име и фамилия",
+                labelCompanions: "Имена и фамилии на гостите, които ще ви придружат (по желание)",
+                placeholderCompanions: "Например: Мария Иванова, Петър Иванов",
+                companionsHint: "Ако ще присъствате сами, оставете полето празно. Посочете само гостите, за които потвърждавате присъствие.",
+                privacyNotice: "Данните се използват за организацията на сватбата. Отговорът се изпраща до младоженците чрез FormSubmit, който съхранява подадените отговори до 30 дни. Информацията за алергии е доброволна. Посочвайте данни за други гости само с тяхно съгласие.",
+                privacyConsent: "Съгласявам се с изпращането и обработването на предоставените данни за организацията на сватбата, включително информация за алергии, ако съм я посочил/а.",
+                errConsent: "Моля, потвърдете съгласието си за изпращане на данните.",
+                sending: "Изпращане…",
+                errSend: "Изпращането не е потвърдено. Данните ви са запазени във формуляра. Моля, опитайте отново или се свържете с нас.",
+                errActivation: "Формулярът все още не е активиран от младоженците. Моля, опитайте отново след активацията.",
+                emailFieldCompanions: "Придружаващи гости",
+                noCompanions: "Няма посочени",
+                placeholderName: "Например: Иван Иванов",
+                labelAttendance: "Ще присъствате ли на сватбата?",
+                attendYes: "С удоволствие ще присъствам",
+                attendNo: "За съжаление няма да мога",
+                labelDietary: "Диетични ограничения или алергии",
+                dietaryHint: "Изберете подходящите опции",
+                dietNone: "Нямам ограничения",
+                dietVegetarian: "Вегетарианец",
+                dietVegan: "Веган",
+                dietAllergy: "Алергия",
+                labelAllergyDetails: "Към какво имате алергия?",
+                placeholderAllergyDetails: "Например: ядки, глутен, лактоза, морски дарове...",
+                labelAlcohol: "Предпочитан алкохол",
+                alcoholHint: "Може да изберете няколко",
+                drinkWhisky: "Уиски",
+                drinkVodka: "Водка",
+                drinkRakia: "Ракия",
+                drinkWhiteWine: "Бяло вино",
+                drinkRedWine: "Червено вино",
+                drinkOther: "Друго",
+                labelOtherDrink: "Напишете вашия желан алкохол:",
+                placeholderOtherDrink: "Например: джин, ром, бира, розе, коняк...",
+                labelHotel: "Имате ли нужда от настаняване в хотел в гр. Плевен?",
+                hotelYes: "Да, имам нужда от хотел",
+                hotelNo: "Не, нямам нужда",
+                labelWish: "Пожелание към младоженците или песен за дансинга",
+                placeholderWish: "Напишете ни пожелание или любима песен, на която ще танцуваме заедно...",
+                btnSubmit: "Изпрати отговор",
+                thanksTitle: "Благодарим ви!",
+                thanksSubtitle: "Вашият отговор е приет за изпращане към",
+
+                btnCopyText: "Копирай текста",
+                copyFeedback: "Текстът на отговора беше копиран в клипборда!",
+                btnNewResponse: "Попълни нов отговор",
+                footerSubtitle: "С радост ви каним на нашата сватба",
+                footerCity: "гр. Плевен, България",
+                errNameRequired: "Моля, въведете вашето име и фамилия.",
+                errAttendanceRequired: "Моля, изберете дали ще присъствате на сватбата.",
+                emailSubjectPrefix: "Потвърждение за сватбата на Сара и Марин",
+                emailGreeting: "Здравейте, Сара и Марин!",
+                emailIntro: "Изпращам своето потвърждение за вашата сватба:",
+                emailFieldName: "Име и фамилия",
+                emailFieldAttendance: "Присъствие",
+                emailFieldDietary: "Диетични ограничения / алергии",
+                emailFieldDrinks: "Предпочитан алкохол",
+                emailFieldHotel: "Настаняване в хотел в гр. Плевен",
+                emailFieldWish: "Пожелание или песен за дансинга",
+                emailClosing: "С най-топли пожелания,",
+                noneSpecified: "Няма ограничения",
+                noDrinkPreference: "Не са посочени предпочитания",
+                noWishAdded: "Няма добавено пожелание"
+            },
+            es: {
+                pageTitle: "Sara & Marín — Invitación de Boda",
+                monogramLeft: "S",
+                monogramRight: "M",
+                navHome: "Inicio",
+                navProgram: "Programa",
+                navRsvp: "Confirmación",
+                navCta: "Confirmar",
+                heroSubtitle: "Con mucha alegría os invitamos a nuestra boda",
+                coupleNames: "Sara & Marín",
+                saveTheDate: "Reservad la fecha",
+                weddingDateBig: "24.04.2027",
+                weddingDayPlace: "Sábado • Pleven, Bulgaria",
+                countdownHeading: "Falta muy poco para el gran día",
+                cdDays: "Días",
+                cdHours: "Horas",
+                cdMinutes: "Minutos",
+                cdSeconds: "Segundos",
+                heroMessage: "Será una inmensa alegría compartir con vosotros este día tan especial, lleno de amor, sonrisas y recuerdos inolvidables.",
+                btnSeeProgram: "Ver programa",
+                btnConfirmHero: "Confirmar asistencia",
+                programEyebrow: "24 de abril de 2027 • Día de la boda",
+                programTitle: "Programa y ubicaciones",
+                programSubtitle: "Detalles de los horarios y lugares donde celebraremos nuestro amor en Pleven, Bulgaria.",
+                event1Time: "14:30 h",
+                event1Title: "Ceremonia Civil",
+                event1Venue: "Sala \"Katya Popova\"",
+                event1Address: "Plaza Vazrazhdane 1, 5800 Pleven",
+                event2Time: "15:30 h",
+                event2Title: "Ceremonia Religiosa",
+                event2Venue: "Iglesia \"Sveta Troitsa\" (Santísima Trinidad)",
+                event2Address: "C/ San Stefano 7 (C/ Sveta Troitsa 7), 5800 Pleven",
+                event3Time: "19:00 h",
+                event3Title: "Celebración y Banquete",
+                event3Venue: "Sala \"Feria\"",
+                event3Address: "B.º Voden, C/ Ivan Mendilikov 2, 5800 Pleven",
+                openMap: "Abrir en el mapa",
+                rsvpEyebrow: "Os esperamos con ilusión",
+                rsvpTitle: "Confirmación de Asistencia",
+                rsvpDeadline: "Por favor, confirmad vuestra asistencia antes del <strong>20 de diciembre de 2026</strong>.",
+                labelName: "Tu nombre y apellidos",
+                labelCompanions: "Nombres y apellidos de las personas que te acompañarán (opcional)",
+                placeholderCompanions: "Por ejemplo: María García, Pedro García",
+                companionsHint: "Si asistirás sin acompañantes, deja este campo en blanco. Indica solo las personas cuya asistencia confirmas.",
+                privacyNotice: "Los datos se utilizan para organizar la boda. La respuesta se envía a los novios mediante FormSubmit, que conserva los envíos durante un máximo de 30 días. La información sobre alergias es voluntaria. Indica datos de otros invitados solo con su consentimiento.",
+                privacyConsent: "Acepto el envío y el tratamiento de los datos facilitados para organizar la boda, incluida la información sobre alergias si la he indicado.",
+                errConsent: "Confirma tu consentimiento para enviar los datos.",
+                sending: "Enviando…",
+                errSend: "No se ha confirmado el envío. Tus datos siguen en el formulario. Inténtalo de nuevo o ponte en contacto con nosotros.",
+                errActivation: "Los novios aún no han activado el formulario. Inténtalo de nuevo tras la activación.",
+                emailFieldCompanions: "Acompañantes",
+                noCompanions: "No indicados",
+                placeholderName: "Por ejemplo: Carlos García",
+                labelAttendance: "¿Asistiréis a nuestra boda?",
+                attendYes: "¡Sí, allí estaré con mucho gusto!",
+                attendNo: "Lo siento, no podré asistir",
+                labelDietary: "Restricciones alimentarias o alergias",
+                dietaryHint: "Seleccionad las opciones adecuadas",
+                dietNone: "Sin restricciones",
+                dietVegetarian: "Vegetariano/a",
+                dietVegan: "Vegano/a",
+                dietAllergy: "Alergia",
+                labelAllergyDetails: "¿A qué tenéis alergia?",
+                placeholderAllergyDetails: "Por ejemplo: frutos secos, gluten, lactosa, mariscos...",
+                labelAlcohol: "Bebida alcohólica preferida",
+                alcoholHint: "Podéis elegir varias opciones",
+                drinkWhisky: "Whisky",
+                drinkVodka: "Vodka",
+                drinkRakia: "Rakia",
+                drinkWhiteWine: "Vino blanco",
+                drinkRedWine: "Vino tinto",
+                drinkOther: "Otro",
+                labelOtherDrink: "Escribid vuestra bebida preferida:",
+                placeholderOtherDrink: "Por ejemplo: ginebra, ron, cerveza, vino rosado...",
+                labelHotel: "¿Necesitáis alojamiento en hotel en Pleven?",
+                hotelYes: "Sí, necesito hotel",
+                hotelNo: "No, no necesito",
+                labelWish: "Dedicatoria para los novios o canción para la pista de baile",
+                placeholderWish: "Escribidnos vuestros buenos deseos o una canción que no puede faltar en la fiesta...",
+                btnSubmit: "Enviar respuesta",
+                thanksTitle: "¡Muchas gracias!",
+                thanksSubtitle: "Vuestra respuesta ha sido aceptada para su envío a",
+
+                btnCopyText: "Copiar texto",
+                copyFeedback: "¡El texto de la respuesta se ha copiado al portapapeles!",
+                btnNewResponse: "Rellenar otra respuesta",
+                footerSubtitle: "Con mucha alegría os invitamos a nuestra boda",
+                footerCity: "Pleven, Bulgaria",
+                errNameRequired: "Por favor, introducid vuestro nombre y apellidos.",
+                errAttendanceRequired: "Por favor, indicad si asistiréis a la boda.",
+                emailSubjectPrefix: "Confirmación de asistencia boda Sara y Marín",
+                emailGreeting: "¡Hola, Sara y Marín!",
+                emailIntro: "Os envío mi confirmación para vuestra boda:",
+                emailFieldName: "Nombre y apellidos",
+                emailFieldAttendance: "Asistencia",
+                emailFieldDietary: "Restricciones alimentarias / alergias",
+                emailFieldDrinks: "Bebida preferida",
+                emailFieldHotel: "Alojamiento en hotel en Pleven",
+                emailFieldWish: "Dedicatoria o canción para el baile",
+                emailClosing: "Con mucho cariño,",
+                noneSpecified: "Sin restricciones",
+                noDrinkPreference: "Sin preferencias especificadas",
+                noWishAdded: "Sin dedicatoria añadida"
+            }
+        };
+
+        /**
+         * СМЯНА НА ЕЗИКА (БЪЛГАРСКИ <-> ИСПАНСКИ)
+         */
+        function setLanguage(lang) {
+            if (!TRANSLATIONS[lang]) return;
+            currentLang = lang;
+            const dict = TRANSLATIONS[lang];
+
+            document.documentElement.lang = lang;
+            document.title = dict.pageTitle;
+
+            document.querySelectorAll("[data-i18n]").forEach((el) => {
+                const key = el.getAttribute("data-i18n");
+                if (dict[key] !== undefined) {
+                    el.innerHTML = dict[key];
+                }
+            });
+
+            document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+                const key = el.getAttribute("data-i18n-placeholder");
+                if (dict[key] !== undefined) {
+                    el.setAttribute("placeholder", dict[key]);
+                }
+            });
+
+            const btnBg = document.getElementById("lang-btn-bg");
+            const btnEs = document.getElementById("lang-btn-es");
+
+            const activeClasses = ["bg-white", "text-sage-800", "shadow-sm", "border", "border-sage-200"];
+            const inactiveClasses = ["text-stone-600", "hover:text-stone-900"];
+
+            if (lang === "bg") {
+                btnBg.classList.add(...activeClasses);
+                btnBg.classList.remove(...inactiveClasses);
+                btnEs.classList.remove(...activeClasses);
+                btnEs.classList.add(...inactiveClasses);
+            } else {
+                btnEs.classList.add(...activeClasses);
+                btnEs.classList.remove(...inactiveClasses);
+                btnBg.classList.remove(...activeClasses);
+                btnBg.classList.add(...inactiveClasses);
+            }
+        }
+
+        /**
+         * ЖИВ БРОЯЧ ДО 24 АПРИЛ 2027 Г., 14:30 Ч.
+         */
+        function initCountdown() {
+            const targetDate = new Date("2027-04-24T14:30:00").getTime();
+            const daysEl = document.getElementById("cd-days");
+            const hoursEl = document.getElementById("cd-hours");
+            const minutesEl = document.getElementById("cd-minutes");
+            const secondsEl = document.getElementById("cd-seconds");
+
+            function updateTimer() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance <= 0) {
+                    daysEl.textContent = "0";
+                    hoursEl.textContent = "00";
+                    minutesEl.textContent = "00";
+                    secondsEl.textContent = "00";
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                daysEl.textContent = days;
+                hoursEl.textContent = String(hours).padStart(2, "0");
+                minutesEl.textContent = String(minutes).padStart(2, "0");
+                secondsEl.textContent = String(seconds).padStart(2, "0");
+            }
+
+            updateTimer();
+            setInterval(updateTimer, 1000);
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            initCountdown();
+
+            const form = document.getElementById("rsvp-form");
+            const errorBox = document.getElementById("form-error-box");
+            const errorText = document.getElementById("form-error-text");
+            const thankYouPanel = document.getElementById("thank-you-panel");
+            const summaryBox = document.getElementById("rsvp-summary-box");
+            const displayTargetEmail = document.getElementById("display-target-email");
+            const submitBtn = document.getElementById("rsvp-submit-btn");
+            const consent = document.getElementById("rsvpConsent");
+            let isSubmitting = false;
+            const copyBtn = document.getElementById("copy-response-btn");
+            const copyFeedback = document.getElementById("copy-feedback");
+            const resetFormBtn = document.getElementById("reset-form-btn");
+
+            // Интерактивни условни полета (Алергия и Друг алкохол)
+            const dietNoneCheckbox = document.getElementById("diet-none");
+            const dietSpecificCheckboxes = document.querySelectorAll(".diet-specific");
+            const dietAllergyCheckbox = document.getElementById("diet-allergy");
+            const allergyDrawer = document.getElementById("allergy-drawer");
+            const allergyDetailsInput = document.getElementById("allergyDetails");
+
+            const drinkOtherCheckbox = document.getElementById("drink-other");
+            const otherDrinkDrawer = document.getElementById("other-drink-drawer");
+            const otherDrinkInput = document.getElementById("otherDrinkDetails");
+
+            function syncConditionalDrawers() {
+                if (dietAllergyCheckbox.checked) {
+                    allergyDrawer.classList.add("open");
+                } else {
+                    allergyDrawer.classList.remove("open");
+                }
+
+                if (drinkOtherCheckbox.checked) {
+                    otherDrinkDrawer.classList.add("open");
+                } else {
+                    otherDrinkDrawer.classList.remove("open");
+                }
+            }
+
+            // Взаимно изключване между "Нямам ограничения" и конкретните диети/алергии
+            dietNoneCheckbox.addEventListener("change", () => {
+                if (dietNoneCheckbox.checked) {
+                    dietSpecificCheckboxes.forEach((cb) => {
+                        cb.checked = false;
+                    });
+                    allergyDetailsInput.value = "";
+                }
+                syncConditionalDrawers();
+            });
+
+            dietSpecificCheckboxes.forEach((cb) => {
+                cb.addEventListener("change", () => {
+                    if (cb.checked) {
+                        dietNoneCheckbox.checked = false;
+                    }
+                    if (!dietAllergyCheckbox.checked) {
+                        allergyDetailsInput.value = "";
+                    }
+                    syncConditionalDrawers();
+                });
+            });
+
+            drinkOtherCheckbox.addEventListener("change", () => {
+                if (!drinkOtherCheckbox.checked) {
+                    otherDrinkInput.value = "";
+                }
+                syncConditionalDrawers();
+            });
+
+            displayTargetEmail.textContent = WEDDING_EMAIL;
+
+            function showError(message) {
+                errorText.textContent = message;
+                errorBox.classList.remove("hidden");
+                errorBox.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+
+            function hideError() {
+                errorBox.classList.add("hidden");
+                errorText.textContent = "";
+            }
+
+            const dietKeyMap = {
+                none: "dietNone",
+                vegetarian: "dietVegetarian",
+                vegan: "dietVegan",
+                allergy: "dietAllergy"
+            };
+
+            const drinkKeyMap = {
+                whisky: "drinkWhisky",
+                vodka: "drinkVodka",
+                rakia: "drinkRakia",
+                whiteWine: "drinkWhiteWine",
+                redWine: "drinkRedWine",
+                other: "drinkOther"
+            };
+
+            form.addEventListener("submit", async (event) => {
+                event.preventDefault();
+                if (isSubmitting) return;
+                hideError();
+
+                const dict = TRANSLATIONS[currentLang];
+                const guestName = document.getElementById("guestName").value.trim();
+                const companions = document.getElementById("companionNames").value.trim();
+                const attendanceEl = document.querySelector('input[name="attendance"]:checked');
+                const hotelEl = document.querySelector('input[name="hotelAccommodation"]:checked');
+                const allergyDetails = allergyDetailsInput.value.trim();
+                const otherDrinkDetails = otherDrinkInput.value.trim();
+                const messageOrSong = document.getElementById("messageOrSong").value.trim();
+
+                if (!guestName) {
+                    showError(dict.errNameRequired);
+                    document.getElementById("guestName").focus();
+                    return;
+                }
+
+                if (!attendanceEl) {
+                    showError(dict.errAttendanceRequired);
+                    return;
+                }
+
+                if (!consent.checked) {
+                    showError(dict.errConsent);
+                    consent.focus();
+                    return;
+                }
+
+                const companionsFormatted = companions || dict.noCompanions;
+
+                // Форматиране на диетичните ограничения
+                const selectedDiets = Array.from(document.querySelectorAll('input[name="dietaryOptions"]:checked'))
+                    .map((cb) => {
+                        const label = dict[dietKeyMap[cb.value]] || cb.value;
+                        if (cb.value === "allergy" && allergyDetails) {
+                            return `${label} (${allergyDetails})`;
+                        }
+                        return label;
+                    });
+                const dietaryFormatted = selectedDiets.length > 0
+                    ? selectedDiets.join(", ")
+                    : dict.noneSpecified;
+
+                // Форматиране на предпочитания алкохол
+                const selectedDrinks = Array.from(document.querySelectorAll('input[name="drinks"]:checked'))
+                    .map((cb) => {
+                        const label = dict[drinkKeyMap[cb.value]] || cb.value;
+                        if (cb.value === "other" && otherDrinkDetails) {
+                            return `${label}: ${otherDrinkDetails}`;
+                        }
+                        return label;
+                    });
+                const drinksFormatted = selectedDrinks.length > 0
+                    ? selectedDrinks.join(", ")
+                    : dict.noDrinkPreference;
+
+                // Форматиране на отговора за хотел
+                const hotelText = hotelEl && hotelEl.value === "yes" ? dict.hotelYes : dict.hotelNo;
+
+                const attendanceText = attendanceEl.value === "yes" ? dict.attendYes : dict.attendNo;
+                const messageFormatted = messageOrSong || dict.noWishAdded;
+
+                const subject = `${dict.emailSubjectPrefix} — ${guestName.replace(/[\r\n]+/g, " ")}`;
+                const responseFields = {
+                    [dict.emailFieldName]: guestName,
+                    [dict.emailFieldCompanions]: companionsFormatted,
+                    [dict.emailFieldAttendance]: attendanceText,
+                    [dict.emailFieldDietary]: dietaryFormatted,
+                    [dict.emailFieldDrinks]: drinksFormatted,
+                    [dict.emailFieldHotel]: hotelText,
+                    [dict.emailFieldWish]: messageFormatted,
+                    [currentLang === "bg" ? "Съгласие за обработване на данни" : "Consentimiento para el tratamiento de datos"]: currentLang === "bg" ? "Да" : "Sí"
+                };
+                const plainSummary = Object.entries(responseFields).map(([key, value]) => `${key}: ${value}`).join("\n");
+                isSubmitting = true;
+                submitBtn.disabled = true;
+                submitBtn.classList.add("opacity-60", "cursor-not-allowed");
+                const submitLabel = submitBtn.querySelector("[data-i18n]");
+                submitLabel.textContent = dict.sending;
+                const controller = new AbortController();
+                const timeout = setTimeout(() => controller.abort(), 20000);
+                try {
+                    const response = await fetch(`https://formsubmit.co/ajax/${WEDDING_EMAIL}`, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                        body: JSON.stringify({ ...responseFields, _subject: subject, _template: "table" }),
+                        signal: controller.signal
+                    });
+                    const result = await response.json();
+                    const message = String(result.message || "");
+                    if (/activat|confirm your email/i.test(message)) {
+                        showError(TRANSLATIONS[currentLang].errActivation);
+                        return;
+                    }
+                    if (!response.ok || !(result.success === true || result.success === "true")) {
+                        throw new Error("Submission not confirmed");
+                    }
+                    summaryBox.textContent = plainSummary;
+                    form.classList.add("hidden");
+                    thankYouPanel.classList.remove("hidden");
+                    thankYouPanel.scrollIntoView({ behavior: "smooth", block: "center" });
+                } catch (error) {
+                    showError(TRANSLATIONS[currentLang].errSend);
+                } finally {
+                    clearTimeout(timeout);
+                    isSubmitting = false;
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove("opacity-60", "cursor-not-allowed");
+                    submitLabel.textContent = TRANSLATIONS[currentLang].btnSubmit;
+                }
+            });
+
+            copyBtn.addEventListener("click", () => {
+                const textToCopy = summaryBox.textContent;
+                const tempInput = document.createElement("textarea");
+                tempInput.value = textToCopy;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand("copy");
+                    copyFeedback.classList.remove("hidden");
+                    setTimeout(() => copyFeedback.classList.add("hidden"), 3500);
+                } catch (err) {
+                    // Игнориране при липса на достъп
+                }
+                document.body.removeChild(tempInput);
+            });
+
+            resetFormBtn.addEventListener("click", () => {
+                form.reset();
+                syncConditionalDrawers();
+                hideError();
+                thankYouPanel.classList.add("hidden");
+                form.classList.remove("hidden");
+            });
+        });
+    </script>
+</body>
+</html>
